@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Large dataset splits & YOLO label caches (exceeds standard repo size)
+dataset/train/
+dataset/valid/
+dataset/test/
+*.cache
+
+# Large Faster R-CNN checkpoints (>100 MB GitHub file limit)
+models/*.pth
+models/**/*.pth
+
+# Original compressed archives
+archives/
+*.zip
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
